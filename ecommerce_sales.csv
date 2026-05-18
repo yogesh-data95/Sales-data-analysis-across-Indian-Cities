@@ -1,0 +1,501 @@
+order_id,date,city,category,payment_method,quantity,unit_price,discount_pct,rating,returned,revenue,month,month_num
+1001,2024-01-01 00:00:00,Mumbai,Home & Kitchen,UPI,2,14999,20.0,3.7,0,23998.4,January,1
+1002,2024-01-01 14:00:00,Jaipur,Clothing,Credit Card,4,2999,25.0,2.8,0,8997.0,January,1
+1003,2024-01-02 04:00:00,Chennai,Clothing,COD,5,199,10.0,4.1,0,895.5,January,1
+1004,2024-01-02 18:00:00,Hyderabad,Books,Debit Card,5,1499,5.0,4.4,0,7120.25,January,1
+1005,2024-01-03 08:00:00,Delhi,Home & Kitchen,COD,2,1499,0.0,2.5,0,2998.0,January,1
+1006,2024-01-03 22:00:00,Delhi,Electronics,Debit Card,1,4999,0.0,4.6,0,4999.0,January,1
+1007,2024-01-04 12:00:00,Delhi,Sports,Debit Card,4,499,20.0,3.0,0,1596.8000000000002,January,1
+1008,2024-01-05 02:00:00,Kolkata,Books,COD,5,499,10.0,3.9,0,2245.5,January,1
+1009,2024-01-05 16:00:00,Hyderabad,Sports,UPI,2,499,25.0,3.5,0,748.5,January,1
+1010,2024-01-06 06:00:00,Chennai,Home & Kitchen,Credit Card,5,4999,20.0,4.3,0,19996.0,January,1
+1011,2024-01-06 20:00:00,Delhi,Home & Kitchen,UPI,4,1499,0.0,3.4,0,5996.0,January,1
+1012,2024-01-07 10:00:00,Jaipur,Clothing,Net Banking,4,199,15.0,4.7,0,676.6,January,1
+1013,2024-01-08 00:00:00,Kolkata,Sports,COD,3,4999,10.0,,0,13497.300000000001,January,1
+1014,2024-01-08 14:00:00,Mumbai,Books,UPI,2,4999,15.0,4.1,0,8498.3,January,1
+1015,2024-01-09 04:00:00,Delhi,Electronics,Debit Card,4,199,20.0,4.5,0,636.8000000000001,January,1
+1016,2024-01-09 18:00:00,Delhi,Electronics,COD,3,499,20.0,4.4,0,1197.6000000000001,January,1
+1017,2024-01-10 08:00:00,Mumbai,Clothing,UPI,3,2999,20.0,2.6,0,7197.6,January,1
+1018,2024-01-10 22:00:00,Bangalore,Books,Credit Card,5,199,5.0,3.5,0,945.25,January,1
+1019,2024-01-11 12:00:00,Bangalore,Sports,COD,5,1499,0.0,4.8,0,7495.0,January,1
+1020,2024-01-12 02:00:00,Mumbai,Electronics,UPI,3,999,20.0,2.8,0,2397.6,January,1
+1021,2024-01-12 16:00:00,Hyderabad,Home & Kitchen,Debit Card,5,14999,0.0,4.3,0,74995.0,January,1
+1022,2024-01-13 06:00:00,Delhi,Clothing,UPI,4,999,5.0,4.9,0,3796.2,January,1
+1023,2024-01-13 20:00:00,Mumbai,Sports,COD,1,9999,0.0,2.6,0,9999.0,January,1
+1024,2024-01-14 10:00:00,Mumbai,Books,Net Banking,4,9999,15.0,4.2,1,33996.6,January,1
+1025,2024-01-15 00:00:00,Bangalore,Books,COD,3,4999,0.0,3.7,0,14997.0,January,1
+1026,2024-01-15 14:00:00,Chennai,Clothing,Credit Card,3,14999,15.0,3.9,0,38247.45,January,1
+1027,2024-01-16 04:00:00,Delhi,Clothing,COD,4,999,30.0,2.7,0,2797.2,January,1
+1028,2024-01-16 18:00:00,Bangalore,Electronics,COD,5,2999,0.0,2.6,1,14995.0,January,1
+1029,2024-01-17 08:00:00,Hyderabad,Electronics,UPI,5,499,0.0,4.2,0,2495.0,January,1
+1030,2024-01-17 22:00:00,Delhi,Books,COD,3,1499,5.0,4.6,0,4272.15,January,1
+1031,2024-01-18 12:00:00,Hyderabad,Books,UPI,2,9999,25.0,4.5,0,14998.5,January,1
+1032,2024-01-19 02:00:00,Delhi,Sports,Credit Card,5,2999,5.0,3.9,0,14245.25,January,1
+1033,2024-01-19 16:00:00,Delhi,Sports,UPI,4,1499,10.0,2.7,0,5396.400000000001,January,1
+1034,2024-01-20 06:00:00,Pune,Home & Kitchen,UPI,5,1499,0.0,4.2,0,7495.0,January,1
+1035,2024-01-20 20:00:00,Jaipur,Books,UPI,4,499,20.0,3.1,1,1596.8000000000002,January,1
+1036,2024-01-21 10:00:00,Kolkata,Sports,Debit Card,3,14999,10.0,4.8,0,40497.3,January,1
+1037,2024-01-22 00:00:00,Mumbai,Books,UPI,5,4999,20.0,4.6,0,19996.0,January,1
+1038,2024-01-22 14:00:00,Delhi,Electronics,Debit Card,4,999,25.0,4.3,0,2997.0,January,1
+1039,2024-01-23 04:00:00,Chennai,Clothing,UPI,3,499,5.0,4.9,0,1422.1499999999999,January,1
+1040,2024-01-23 18:00:00,Bangalore,Electronics,UPI,2,2999,20.0,2.6,0,4798.400000000001,January,1
+1041,2024-01-24 08:00:00,Delhi,Sports,Credit Card,4,4999,0.0,4.3,0,19996.0,January,1
+1042,2024-01-24 22:00:00,Bangalore,Home & Kitchen,Debit Card,2,2999,25.0,3.3,0,4498.5,January,1
+1043,2024-01-25 12:00:00,Delhi,Electronics,UPI,2,4999,15.0,4.8,0,8498.3,January,1
+1044,2024-01-26 02:00:00,Pune,Home & Kitchen,Debit Card,1,14999,25.0,3.2,0,11249.25,January,1
+1045,2024-01-26 16:00:00,Mumbai,Home & Kitchen,COD,5,9999,0.0,4.3,0,49995.0,January,1
+1046,2024-01-27 06:00:00,Hyderabad,Clothing,Debit Card,4,2999,0.0,4.7,0,11996.0,January,1
+1047,2024-01-27 20:00:00,Mumbai,Electronics,UPI,2,499,10.0,2.6,0,898.2,January,1
+1048,2024-01-28 10:00:00,Bangalore,Home & Kitchen,UPI,1,4999,10.0,3.5,0,4499.1,January,1
+1049,2024-01-29 00:00:00,Bangalore,Clothing,COD,3,4999,5.0,4.4,0,14247.15,January,1
+1050,2024-01-29 14:00:00,Delhi,Books,UPI,4,1499,10.0,3.6,0,5396.400000000001,January,1
+1051,2024-01-30 04:00:00,Jaipur,Clothing,COD,2,1499,0.0,3.2,1,2998.0,January,1
+1052,2024-01-30 18:00:00,Chennai,Books,Credit Card,5,199,10.0,3.0,0,895.5,January,1
+1053,2024-01-31 08:00:00,Pune,Home & Kitchen,COD,1,2999,,2.8,0,2999.0,January,1
+1054,2024-01-31 22:00:00,Pune,Home & Kitchen,Debit Card,2,1499,10.0,4.6,0,2698.2000000000003,January,1
+1055,2024-02-01 12:00:00,Hyderabad,Books,Net Banking,5,199,0.0,,0,995.0,February,2
+1056,2024-02-02 02:00:00,Pune,Clothing,Credit Card,2,9999,10.0,2.7,0,17998.2,February,2
+1057,2024-02-02 16:00:00,Delhi,Electronics,Debit Card,4,9999,0.0,3.5,1,39996.0,February,2
+1058,2024-02-03 06:00:00,Delhi,Electronics,Credit Card,4,1499,30.0,3.4,0,4197.2,February,2
+1059,2024-02-03 20:00:00,Delhi,Books,Credit Card,4,2999,0.0,3.0,0,11996.0,February,2
+1060,2024-02-04 10:00:00,Mumbai,Home & Kitchen,Debit Card,1,4999,20.0,3.6,0,3999.2000000000003,February,2
+1061,2024-02-05 00:00:00,Mumbai,Home & Kitchen,COD,4,999,30.0,3.3,0,2797.2,February,2
+1062,2024-02-05 14:00:00,Mumbai,Electronics,Net Banking,5,14999,20.0,3.4,0,59996.0,February,2
+1063,2024-02-06 04:00:00,Kolkata,Electronics,Debit Card,2,2999,15.0,4.3,0,5098.3,February,2
+1064,2024-02-06 18:00:00,Mumbai,Electronics,Credit Card,3,14999,20.0,3.1,0,35997.6,February,2
+1065,2024-02-07 08:00:00,Mumbai,Clothing,Credit Card,5,499,30.0,4.1,0,1746.5,February,2
+1066,2024-02-07 22:00:00,Bangalore,Home & Kitchen,Debit Card,5,9999,15.0,3.9,0,42495.75,February,2
+1067,2024-02-08 12:00:00,Delhi,Clothing,UPI,4,1499,15.0,3.9,0,5096.599999999999,February,2
+1068,2024-02-09 02:00:00,Kolkata,Clothing,UPI,1,1499,15.0,4.2,0,1274.1499999999999,February,2
+1069,2024-02-09 16:00:00,Delhi,Sports,Credit Card,2,14999,10.0,3.9,0,26998.2,February,2
+1070,2024-02-10 06:00:00,Jaipur,Clothing,UPI,1,4999,15.0,4.7,0,4249.15,February,2
+1071,2024-02-10 20:00:00,Chennai,Clothing,UPI,2,14999,10.0,4.2,0,26998.2,February,2
+1072,2024-02-11 10:00:00,Delhi,Books,UPI,2,499,5.0,3.9,0,948.0999999999999,February,2
+1073,2024-02-12 00:00:00,Delhi,Clothing,UPI,1,4999,0.0,4.6,0,4999.0,February,2
+1074,2024-02-12 14:00:00,Kolkata,Home & Kitchen,UPI,5,499,0.0,4.0,0,2495.0,February,2
+1075,2024-02-13 04:00:00,Chennai,Books,Net Banking,2,999,5.0,3.2,0,1898.1,February,2
+1076,2024-02-13 18:00:00,Chennai,Sports,Credit Card,1,9999,0.0,3.0,0,9999.0,February,2
+1077,2024-02-14 08:00:00,Chennai,Electronics,Credit Card,2,1499,15.0,2.9,0,2548.2999999999997,February,2
+1078,2024-02-14 22:00:00,Delhi,Sports,Debit Card,3,1499,5.0,4.7,1,4272.15,February,2
+1079,2024-02-15 12:00:00,Mumbai,Clothing,UPI,5,999,20.0,4.3,0,3996.0,February,2
+1080,2024-02-16 02:00:00,Delhi,Electronics,COD,4,199,0.0,4.8,0,796.0,February,2
+1081,2024-02-16 16:00:00,Kolkata,Clothing,Debit Card,2,9999,5.0,4.0,0,18998.1,February,2
+1082,2024-02-17 06:00:00,Hyderabad,Sports,UPI,3,4999,20.0,3.7,0,11997.6,February,2
+1083,2024-02-17 20:00:00,Mumbai,Clothing,Credit Card,4,999,15.0,2.6,0,3396.6,February,2
+1084,2024-02-18 10:00:00,Delhi,Clothing,COD,4,4999,0.0,4.2,0,19996.0,February,2
+1085,2024-02-19 00:00:00,Mumbai,Home & Kitchen,COD,2,14999,25.0,4.0,0,22498.5,February,2
+1086,2024-02-19 14:00:00,Mumbai,Electronics,Credit Card,1,2999,25.0,5.0,0,2249.25,February,2
+1087,2024-02-20 04:00:00,Chennai,Electronics,Debit Card,2,1499,5.0,3.1,0,2848.1,February,2
+1088,2024-02-20 18:00:00,Hyderabad,Electronics,UPI,3,4999,5.0,3.8,0,14247.15,February,2
+1089,2024-02-21 08:00:00,Kolkata,Electronics,Net Banking,4,499,30.0,4.1,0,1397.1999999999998,February,2
+1090,2024-02-21 22:00:00,Bangalore,Electronics,UPI,2,4999,15.0,4.1,0,8498.3,February,2
+1091,2024-02-22 12:00:00,Delhi,Electronics,COD,1,2999,10.0,3.9,1,2699.1,February,2
+1092,2024-02-23 02:00:00,Chennai,Home & Kitchen,Debit Card,2,9999,20.0,4.4,0,15998.400000000001,February,2
+1093,2024-02-23 16:00:00,Chennai,Electronics,Debit Card,5,1499,5.0,3.0,0,7120.25,February,2
+1094,2024-02-24 06:00:00,Hyderabad,Clothing,Credit Card,1,14999,10.0,,0,13499.1,February,2
+1095,2024-02-24 20:00:00,Chennai,Books,UPI,3,999,5.0,4.0,0,2847.15,February,2
+1096,2024-02-25 10:00:00,Bangalore,Clothing,UPI,4,14999,20.0,,0,47996.8,February,2
+1097,2024-02-26 00:00:00,Bangalore,Home & Kitchen,UPI,2,2999,15.0,4.6,0,5098.3,February,2
+1098,2024-02-26 14:00:00,Bangalore,Electronics,UPI,1,1499,15.0,3.3,0,1274.1499999999999,February,2
+1099,2024-02-27 04:00:00,Delhi,Electronics,Debit Card,5,4999,5.0,3.2,0,23745.25,February,2
+1100,2024-02-27 18:00:00,Delhi,Electronics,Credit Card,1,9999,5.0,5.0,0,9499.05,February,2
+1101,2024-02-28 08:00:00,Delhi,Electronics,UPI,5,199,10.0,3.8,0,895.5,February,2
+1102,2024-02-28 22:00:00,Hyderabad,Electronics,Net Banking,3,9999,20.0,4.8,0,23997.600000000002,February,2
+1103,2024-02-29 12:00:00,Mumbai,Electronics,COD,4,199,10.0,2.9,1,716.4,February,2
+1104,2024-03-01 02:00:00,Bangalore,Electronics,COD,3,499,0.0,4.1,0,1497.0,March,3
+1105,2024-03-01 16:00:00,Pune,Electronics,Net Banking,2,9999,25.0,4.5,0,14998.5,March,3
+1106,2024-03-02 06:00:00,Mumbai,Clothing,UPI,1,1499,0.0,4.9,1,1499.0,March,3
+1107,2024-03-02 20:00:00,Bangalore,Electronics,Credit Card,5,199,30.0,3.3,0,696.5,March,3
+1108,2024-03-03 10:00:00,Chennai,Clothing,Debit Card,5,999,0.0,4.3,1,4995.0,March,3
+1109,2024-03-04 00:00:00,Mumbai,Clothing,Debit Card,1,1499,15.0,3.8,0,1274.1499999999999,March,3
+1110,2024-03-04 14:00:00,Delhi,Home & Kitchen,UPI,1,999,0.0,2.7,0,999.0,March,3
+1111,2024-03-05 04:00:00,Mumbai,Electronics,COD,2,9999,25.0,4.2,0,14998.5,March,3
+1112,2024-03-05 18:00:00,Delhi,Books,UPI,3,999,10.0,,0,2697.3,March,3
+1113,2024-03-06 08:00:00,Pune,Home & Kitchen,UPI,5,199,0.0,4.8,0,995.0,March,3
+1114,2024-03-06 22:00:00,Kolkata,Electronics,Credit Card,2,1499,5.0,3.7,1,2848.1,March,3
+1115,2024-03-07 12:00:00,Hyderabad,Books,Credit Card,3,4999,0.0,3.1,0,14997.0,March,3
+1116,2024-03-08 02:00:00,Kolkata,Sports,Credit Card,2,2999,0.0,,0,5998.0,March,3
+1117,2024-03-08 16:00:00,Kolkata,Electronics,UPI,5,199,25.0,3.5,0,746.25,March,3
+1118,2024-03-09 06:00:00,Delhi,Electronics,COD,1,199,10.0,3.3,0,179.1,March,3
+1119,2024-03-09 20:00:00,Pune,Books,UPI,1,4999,20.0,4.4,0,3999.2000000000003,March,3
+1120,2024-03-10 10:00:00,Bangalore,Home & Kitchen,UPI,3,1499,15.0,3.4,1,3822.45,March,3
+1121,2024-03-11 00:00:00,Kolkata,Electronics,COD,4,1499,15.0,4.9,0,5096.599999999999,March,3
+1122,2024-03-11 14:00:00,Pune,Electronics,Net Banking,3,14999,0.0,4.9,0,44997.0,March,3
+1123,2024-03-12 04:00:00,Mumbai,Clothing,COD,4,9999,5.0,4.1,1,37996.2,March,3
+1124,2024-03-12 18:00:00,Delhi,Clothing,COD,2,999,20.0,4.8,0,1598.4,March,3
+1125,2024-03-13 08:00:00,Mumbai,Home & Kitchen,Debit Card,2,9999,30.0,4.4,0,13998.599999999999,March,3
+1126,2024-03-13 22:00:00,Bangalore,Clothing,Credit Card,5,4999,5.0,3.9,0,23745.25,March,3
+1127,2024-03-14 12:00:00,Kolkata,Clothing,UPI,4,9999,5.0,3.0,0,37996.2,March,3
+1128,2024-03-15 02:00:00,Kolkata,Home & Kitchen,Credit Card,5,4999,10.0,3.6,0,22495.5,March,3
+1129,2024-03-15 16:00:00,Delhi,Electronics,Credit Card,1,1499,30.0,3.9,0,1049.3,March,3
+1130,2024-03-16 06:00:00,Bangalore,Electronics,UPI,4,999,5.0,4.7,0,3796.2,March,3
+1131,2024-03-16 20:00:00,Bangalore,Home & Kitchen,Debit Card,3,9999,10.0,3.7,0,26997.3,March,3
+1132,2024-03-17 10:00:00,Mumbai,Books,Credit Card,1,199,25.0,4.7,0,149.25,March,3
+1133,2024-03-18 00:00:00,Delhi,Clothing,UPI,1,499,0.0,4.2,0,499.0,March,3
+1134,2024-03-18 14:00:00,Mumbai,Clothing,UPI,3,14999,0.0,2.8,0,44997.0,March,3
+1135,2024-03-19 04:00:00,Pune,Electronics,Debit Card,1,2999,15.0,5.0,0,2549.15,March,3
+1136,2024-03-19 18:00:00,Mumbai,Clothing,UPI,4,199,25.0,3.8,0,597.0,March,3
+1137,2024-03-20 08:00:00,Bangalore,Clothing,COD,5,1499,5.0,3.5,0,7120.25,March,3
+1138,2024-03-20 22:00:00,Chennai,Electronics,Credit Card,1,2999,10.0,4.1,0,2699.1,March,3
+1139,2024-03-21 12:00:00,Mumbai,Electronics,Credit Card,4,499,10.0,2.8,0,1796.4,March,3
+1140,2024-03-22 02:00:00,Jaipur,Clothing,Credit Card,2,499,10.0,4.1,0,898.2,March,3
+1141,2024-03-22 16:00:00,Jaipur,Electronics,COD,4,999,15.0,3.7,0,3396.6,March,3
+1142,2024-03-23 06:00:00,Mumbai,Clothing,UPI,5,2999,10.0,3.5,0,13495.5,March,3
+1143,2024-03-23 20:00:00,Bangalore,Electronics,Debit Card,4,999,,4.9,0,3996.0,March,3
+1144,2024-03-24 10:00:00,Mumbai,Clothing,Credit Card,3,199,10.0,3.8,0,537.3000000000001,March,3
+1145,2024-03-25 00:00:00,Mumbai,Electronics,UPI,5,4999,15.0,3.0,0,21245.75,March,3
+1146,2024-03-25 14:00:00,Delhi,Books,COD,2,4999,10.0,3.6,0,8998.2,March,3
+1147,2024-03-26 04:00:00,Hyderabad,Home & Kitchen,Debit Card,3,4999,25.0,4.8,0,11247.75,March,3
+1148,2024-03-26 18:00:00,Bangalore,Home & Kitchen,Debit Card,4,2999,0.0,2.9,0,11996.0,March,3
+1149,2024-03-27 08:00:00,Delhi,Books,COD,5,4999,20.0,,1,19996.0,March,3
+1150,2024-03-27 22:00:00,Mumbai,Clothing,COD,2,199,20.0,2.5,0,318.40000000000003,March,3
+1151,2024-03-28 12:00:00,Pune,Electronics,Debit Card,3,999,5.0,2.5,0,2847.15,March,3
+1152,2024-03-29 02:00:00,Mumbai,Clothing,COD,2,2999,10.0,4.6,1,5398.2,March,3
+1153,2024-03-29 16:00:00,Delhi,Home & Kitchen,Debit Card,4,999,10.0,4.3,0,3596.4,March,3
+1154,2024-03-30 06:00:00,Bangalore,Home & Kitchen,Debit Card,2,2999,5.0,3.4,1,5698.099999999999,March,3
+1155,2024-03-30 20:00:00,Jaipur,Clothing,Debit Card,1,999,10.0,4.2,0,899.1,March,3
+1156,2024-03-31 10:00:00,Mumbai,Electronics,Debit Card,3,499,0.0,3.5,0,1497.0,March,3
+1157,2024-04-01 00:00:00,Chennai,Electronics,UPI,2,999,5.0,4.9,0,1898.1,April,4
+1158,2024-04-01 14:00:00,Chennai,Clothing,COD,4,4999,20.0,4.9,0,15996.800000000001,April,4
+1159,2024-04-02 04:00:00,Mumbai,Home & Kitchen,COD,4,499,5.0,3.5,0,1896.1999999999998,April,4
+1160,2024-04-02 18:00:00,Chennai,Home & Kitchen,UPI,2,999,20.0,4.6,0,1598.4,April,4
+1161,2024-04-03 08:00:00,Mumbai,Clothing,COD,4,2999,10.0,4.4,0,10796.4,April,4
+1162,2024-04-03 22:00:00,Hyderabad,Sports,UPI,5,2999,25.0,3.3,0,11246.25,April,4
+1163,2024-04-04 12:00:00,Hyderabad,Home & Kitchen,UPI,5,14999,15.0,3.1,0,63745.75,April,4
+1164,2024-04-05 02:00:00,Bangalore,Electronics,Debit Card,5,2999,0.0,3.6,0,14995.0,April,4
+1165,2024-04-05 16:00:00,Delhi,Electronics,UPI,1,1499,15.0,4.5,1,1274.1499999999999,April,4
+1166,2024-04-06 06:00:00,Kolkata,Electronics,COD,2,199,0.0,4.9,0,398.0,April,4
+1167,2024-04-06 20:00:00,Mumbai,Electronics,COD,1,2999,10.0,4.4,0,2699.1,April,4
+1168,2024-04-07 10:00:00,Delhi,Electronics,Credit Card,4,499,25.0,4.6,0,1497.0,April,4
+1169,2024-04-08 00:00:00,Delhi,Electronics,UPI,1,14999,0.0,4.0,0,14999.0,April,4
+1170,2024-04-08 14:00:00,Hyderabad,Electronics,UPI,4,2999,10.0,4.6,0,10796.4,April,4
+1171,2024-04-09 04:00:00,Chennai,Electronics,Debit Card,4,1499,20.0,,0,4796.8,April,4
+1172,2024-04-09 18:00:00,Delhi,Books,Net Banking,3,4999,25.0,3.4,0,11247.75,April,4
+1173,2024-04-10 08:00:00,Bangalore,Electronics,Debit Card,5,499,15.0,3.9,0,2120.75,April,4
+1174,2024-04-10 22:00:00,Mumbai,Clothing,UPI,4,1499,5.0,4.5,0,5696.2,April,4
+1175,2024-04-11 12:00:00,Hyderabad,Clothing,Debit Card,3,4999,15.0,2.6,0,12747.449999999999,April,4
+1176,2024-04-12 02:00:00,Delhi,Sports,Credit Card,5,9999,5.0,4.5,0,47495.25,April,4
+1177,2024-04-12 16:00:00,Chennai,Electronics,Debit Card,4,9999,20.0,2.9,0,31996.800000000003,April,4
+1178,2024-04-13 06:00:00,Mumbai,Clothing,UPI,4,499,30.0,3.8,0,1397.1999999999998,April,4
+1179,2024-04-13 20:00:00,Pune,Sports,Debit Card,1,999,20.0,4.5,0,799.2,April,4
+1180,2024-04-14 10:00:00,Delhi,Books,Credit Card,1,199,,3.1,0,199.0,April,4
+1181,2024-04-15 00:00:00,Mumbai,Books,Net Banking,5,14999,0.0,3.1,0,74995.0,April,4
+1182,2024-04-15 14:00:00,Delhi,Electronics,UPI,4,199,20.0,3.5,0,636.8000000000001,April,4
+1183,2024-04-16 04:00:00,Pune,Electronics,Debit Card,2,1499,20.0,4.7,0,2398.4,April,4
+1184,2024-04-16 18:00:00,Kolkata,Home & Kitchen,COD,1,4999,0.0,2.5,0,4999.0,April,4
+1185,2024-04-17 08:00:00,Mumbai,Sports,UPI,5,199,25.0,4.8,0,746.25,April,4
+1186,2024-04-17 22:00:00,Hyderabad,Home & Kitchen,COD,4,4999,5.0,2.9,0,18996.2,April,4
+1187,2024-04-18 12:00:00,Kolkata,Home & Kitchen,Debit Card,4,4999,15.0,5.0,0,16996.6,April,4
+1188,2024-04-19 02:00:00,Hyderabad,Electronics,UPI,2,1499,20.0,4.9,0,2398.4,April,4
+1189,2024-04-19 16:00:00,Bangalore,Books,UPI,5,1499,15.0,3.7,0,6370.75,April,4
+1190,2024-04-20 06:00:00,Mumbai,Electronics,Debit Card,4,1499,0.0,3.8,0,5996.0,April,4
+1191,2024-04-20 20:00:00,Delhi,Clothing,UPI,1,199,15.0,3.7,0,169.15,April,4
+1192,2024-04-21 10:00:00,Pune,Clothing,Credit Card,2,9999,10.0,4.1,0,17998.2,April,4
+1193,2024-04-22 00:00:00,Pune,Clothing,UPI,5,1499,25.0,2.7,0,5621.25,April,4
+1194,2024-04-22 14:00:00,Hyderabad,Electronics,Debit Card,2,14999,10.0,2.6,0,26998.2,April,4
+1195,2024-04-23 04:00:00,Mumbai,Electronics,UPI,1,199,5.0,2.6,0,189.04999999999998,April,4
+1196,2024-04-23 18:00:00,Mumbai,Home & Kitchen,COD,5,1499,20.0,3.6,0,5996.0,April,4
+1197,2024-04-24 08:00:00,Chennai,Electronics,Net Banking,2,2999,10.0,3.2,0,5398.2,April,4
+1198,2024-04-24 22:00:00,Pune,Home & Kitchen,Net Banking,3,4999,15.0,4.1,0,12747.449999999999,April,4
+1199,2024-04-25 12:00:00,Kolkata,Electronics,Debit Card,1,14999,15.0,5.0,0,12749.15,April,4
+1200,2024-04-26 02:00:00,Chennai,Clothing,UPI,1,1499,25.0,3.5,0,1124.25,April,4
+1201,2024-04-26 16:00:00,Hyderabad,Clothing,Debit Card,1,499,,3.9,0,499.0,April,4
+1202,2024-04-27 06:00:00,Delhi,Electronics,UPI,3,4999,,3.5,0,14997.0,April,4
+1203,2024-04-27 20:00:00,Delhi,Clothing,UPI,3,4999,0.0,4.6,0,14997.0,April,4
+1204,2024-04-28 10:00:00,Pune,Electronics,UPI,4,1499,0.0,4.8,0,5996.0,April,4
+1205,2024-04-29 00:00:00,Hyderabad,Electronics,Credit Card,2,9999,0.0,4.7,0,19998.0,April,4
+1206,2024-04-29 14:00:00,Delhi,Sports,Debit Card,4,999,0.0,4.9,0,3996.0,April,4
+1207,2024-04-30 04:00:00,Delhi,Clothing,Debit Card,2,9999,15.0,2.6,0,16998.3,April,4
+1208,2024-04-30 18:00:00,Hyderabad,Books,Credit Card,3,1499,20.0,4.6,0,3597.6000000000004,April,4
+1209,2024-05-01 08:00:00,Delhi,Electronics,UPI,3,4999,10.0,4.4,0,13497.300000000001,May,5
+1210,2024-05-01 22:00:00,Delhi,Home & Kitchen,Net Banking,4,14999,20.0,3.1,0,47996.8,May,5
+1211,2024-05-02 12:00:00,Bangalore,Books,Credit Card,5,499,30.0,4.9,0,1746.5,May,5
+1212,2024-05-03 02:00:00,Chennai,Home & Kitchen,Credit Card,4,14999,20.0,2.9,1,47996.8,May,5
+1213,2024-05-03 16:00:00,Hyderabad,Clothing,UPI,2,14999,15.0,4.2,0,25498.3,May,5
+1214,2024-05-04 06:00:00,Mumbai,Clothing,Debit Card,4,4999,10.0,3.1,0,17996.4,May,5
+1215,2024-05-04 20:00:00,Chennai,Clothing,Debit Card,1,9999,10.0,3.6,0,8999.1,May,5
+1216,2024-05-05 10:00:00,Mumbai,Sports,UPI,2,499,0.0,4.3,0,998.0,May,5
+1217,2024-05-06 00:00:00,Mumbai,Books,UPI,2,199,10.0,3.9,0,358.2,May,5
+1218,2024-05-06 14:00:00,Chennai,Sports,Debit Card,5,2999,25.0,3.6,0,11246.25,May,5
+1219,2024-05-07 04:00:00,Hyderabad,Electronics,Debit Card,3,4999,20.0,3.3,0,11997.6,May,5
+1220,2024-05-07 18:00:00,Kolkata,Home & Kitchen,UPI,2,1499,5.0,4.6,0,2848.1,May,5
+1221,2024-05-08 08:00:00,Hyderabad,Sports,Net Banking,3,199,10.0,,0,537.3000000000001,May,5
+1222,2024-05-08 22:00:00,Hyderabad,Electronics,UPI,4,2999,20.0,3.6,0,9596.800000000001,May,5
+1223,2024-05-09 12:00:00,Delhi,Electronics,Credit Card,1,1499,0.0,4.8,0,1499.0,May,5
+1224,2024-05-10 02:00:00,Mumbai,Home & Kitchen,COD,5,14999,10.0,4.6,0,67495.5,May,5
+1225,2024-05-10 16:00:00,Mumbai,Home & Kitchen,Credit Card,3,999,25.0,3.5,0,2247.75,May,5
+1226,2024-05-11 06:00:00,Mumbai,Books,Debit Card,2,1499,10.0,4.4,0,2698.2000000000003,May,5
+1227,2024-05-11 20:00:00,Jaipur,Electronics,Credit Card,3,499,0.0,4.6,0,1497.0,May,5
+1228,2024-05-12 10:00:00,Mumbai,Books,UPI,2,499,10.0,4.7,0,898.2,May,5
+1229,2024-05-13 00:00:00,Pune,Electronics,Net Banking,3,999,25.0,3.9,1,2247.75,May,5
+1230,2024-05-13 14:00:00,Hyderabad,Electronics,Credit Card,2,199,15.0,3.0,0,338.3,May,5
+1231,2024-05-14 04:00:00,Kolkata,Electronics,COD,4,2999,5.0,3.1,0,11396.199999999999,May,5
+1232,2024-05-14 18:00:00,Bangalore,Books,UPI,2,1499,10.0,3.2,0,2698.2000000000003,May,5
+1233,2024-05-15 08:00:00,Hyderabad,Home & Kitchen,UPI,2,499,10.0,4.0,0,898.2,May,5
+1234,2024-05-15 22:00:00,Bangalore,Clothing,UPI,1,199,15.0,2.6,0,169.15,May,5
+1235,2024-05-16 12:00:00,Delhi,Clothing,Debit Card,2,999,20.0,4.1,0,1598.4,May,5
+1236,2024-05-17 02:00:00,Chennai,Books,Credit Card,1,9999,0.0,3.4,0,9999.0,May,5
+1237,2024-05-17 16:00:00,Mumbai,Clothing,COD,5,4999,25.0,3.2,0,18746.25,May,5
+1238,2024-05-18 06:00:00,Delhi,Books,Credit Card,1,9999,0.0,,1,9999.0,May,5
+1239,2024-05-18 20:00:00,Hyderabad,Clothing,Net Banking,4,9999,10.0,3.7,0,35996.4,May,5
+1240,2024-05-19 10:00:00,Delhi,Clothing,UPI,1,499,0.0,2.7,0,499.0,May,5
+1241,2024-05-20 00:00:00,Pune,Clothing,COD,5,14999,10.0,4.6,0,67495.5,May,5
+1242,2024-05-20 14:00:00,Jaipur,Clothing,Debit Card,4,14999,10.0,2.6,0,53996.4,May,5
+1243,2024-05-21 04:00:00,Pune,Home & Kitchen,Debit Card,3,999,10.0,4.3,0,2697.3,May,5
+1244,2024-05-21 18:00:00,Mumbai,Clothing,COD,3,1499,0.0,4.4,0,4497.0,May,5
+1245,2024-05-22 08:00:00,Delhi,Electronics,Debit Card,1,14999,15.0,3.4,0,12749.15,May,5
+1246,2024-05-22 22:00:00,Pune,Books,Debit Card,1,9999,0.0,4.6,0,9999.0,May,5
+1247,2024-05-23 12:00:00,Bangalore,Clothing,UPI,5,14999,20.0,3.8,0,59996.0,May,5
+1248,2024-05-24 02:00:00,Jaipur,Clothing,UPI,5,9999,25.0,3.7,0,37496.25,May,5
+1249,2024-05-24 16:00:00,Jaipur,Sports,COD,2,2999,5.0,2.6,0,5698.099999999999,May,5
+1250,2024-05-25 06:00:00,Kolkata,Home & Kitchen,Debit Card,5,499,10.0,3.2,0,2245.5,May,5
+1251,2024-05-25 20:00:00,Mumbai,Electronics,Debit Card,2,499,10.0,4.8,0,898.2,May,5
+1252,2024-05-26 10:00:00,Mumbai,Sports,Credit Card,4,1499,0.0,3.5,0,5996.0,May,5
+1253,2024-05-27 00:00:00,Kolkata,Home & Kitchen,UPI,1,14999,10.0,3.9,1,13499.1,May,5
+1254,2024-05-27 14:00:00,Mumbai,Clothing,UPI,4,14999,20.0,3.8,0,47996.8,May,5
+1255,2024-05-28 04:00:00,Delhi,Electronics,Debit Card,5,4999,15.0,4.0,1,21245.75,May,5
+1256,2024-05-28 18:00:00,Hyderabad,Books,Credit Card,4,199,0.0,2.7,1,796.0,May,5
+1257,2024-05-29 08:00:00,Pune,Home & Kitchen,UPI,4,2999,20.0,3.4,0,9596.800000000001,May,5
+1258,2024-05-29 22:00:00,Chennai,Clothing,Credit Card,4,499,10.0,4.3,0,1796.4,May,5
+1259,2024-05-30 12:00:00,Hyderabad,Books,UPI,5,2999,20.0,3.0,0,11996.0,May,5
+1260,2024-05-31 02:00:00,Delhi,Books,Credit Card,4,499,15.0,3.0,0,1696.6,May,5
+1261,2024-05-31 16:00:00,Hyderabad,Electronics,UPI,2,2999,15.0,2.5,0,5098.3,May,5
+1262,2024-06-01 06:00:00,Jaipur,Clothing,Debit Card,5,999,0.0,3.6,0,4995.0,June,6
+1263,2024-06-01 20:00:00,Delhi,Electronics,UPI,4,9999,0.0,4.7,0,39996.0,June,6
+1264,2024-06-02 10:00:00,Bangalore,Home & Kitchen,Credit Card,5,499,30.0,2.6,1,1746.5,June,6
+1265,2024-06-03 00:00:00,Kolkata,Electronics,UPI,3,2999,5.0,3.0,1,8547.15,June,6
+1266,2024-06-03 14:00:00,Chennai,Home & Kitchen,UPI,2,14999,30.0,3.3,0,20998.6,June,6
+1267,2024-06-04 04:00:00,Chennai,Books,Credit Card,4,199,10.0,4.3,0,716.4,June,6
+1268,2024-06-04 18:00:00,Chennai,Books,Credit Card,3,999,0.0,4.1,0,2997.0,June,6
+1269,2024-06-05 08:00:00,Mumbai,Clothing,Debit Card,3,999,0.0,,0,2997.0,June,6
+1270,2024-06-05 22:00:00,Mumbai,Books,UPI,5,199,5.0,4.4,0,945.25,June,6
+1271,2024-06-06 12:00:00,Kolkata,Electronics,Debit Card,3,2999,25.0,4.0,0,6747.75,June,6
+1272,2024-06-07 02:00:00,Kolkata,Books,COD,2,14999,10.0,4.7,0,26998.2,June,6
+1273,2024-06-07 16:00:00,Kolkata,Electronics,Debit Card,2,1499,10.0,4.5,1,2698.2000000000003,June,6
+1274,2024-06-08 06:00:00,Pune,Clothing,UPI,1,199,5.0,3.1,0,189.04999999999998,June,6
+1275,2024-06-08 20:00:00,Bangalore,Books,Credit Card,2,2999,0.0,3.2,0,5998.0,June,6
+1276,2024-06-09 10:00:00,Bangalore,Electronics,UPI,3,199,10.0,2.8,0,537.3000000000001,June,6
+1277,2024-06-10 00:00:00,Kolkata,Electronics,UPI,2,199,0.0,3.3,0,398.0,June,6
+1278,2024-06-10 14:00:00,Hyderabad,Home & Kitchen,Net Banking,5,499,20.0,5.0,0,1996.0,June,6
+1279,2024-06-11 04:00:00,Chennai,Home & Kitchen,UPI,1,2999,10.0,3.5,1,2699.1,June,6
+1280,2024-06-11 18:00:00,Kolkata,Home & Kitchen,Credit Card,3,1499,10.0,3.1,0,4047.3,June,6
+1281,2024-06-12 08:00:00,Pune,Home & Kitchen,Debit Card,1,9999,10.0,4.4,0,8999.1,June,6
+1282,2024-06-12 22:00:00,Mumbai,Clothing,Debit Card,3,499,10.0,3.9,0,1347.3,June,6
+1283,2024-06-13 12:00:00,Mumbai,Electronics,Credit Card,5,199,30.0,2.9,0,696.5,June,6
+1284,2024-06-14 02:00:00,Delhi,Clothing,UPI,1,9999,10.0,3.5,0,8999.1,June,6
+1285,2024-06-14 16:00:00,Hyderabad,Electronics,UPI,4,4999,0.0,3.5,0,19996.0,June,6
+1286,2024-06-15 06:00:00,Delhi,Sports,Credit Card,3,9999,15.0,,0,25497.45,June,6
+1287,2024-06-15 20:00:00,Bangalore,Home & Kitchen,UPI,4,199,0.0,2.6,0,796.0,June,6
+1288,2024-06-16 10:00:00,Bangalore,Clothing,Credit Card,1,199,0.0,3.2,0,199.0,June,6
+1289,2024-06-17 00:00:00,Mumbai,Clothing,UPI,4,14999,30.0,3.8,0,41997.2,June,6
+1290,2024-06-17 14:00:00,Hyderabad,Sports,UPI,4,2999,20.0,3.2,0,9596.800000000001,June,6
+1291,2024-06-18 04:00:00,Delhi,Electronics,Credit Card,1,2999,30.0,4.1,0,2099.2999999999997,June,6
+1292,2024-06-18 18:00:00,Delhi,Home & Kitchen,UPI,5,499,10.0,3.7,0,2245.5,June,6
+1293,2024-06-19 08:00:00,Kolkata,Clothing,Credit Card,4,1499,10.0,3.4,0,5396.400000000001,June,6
+1294,2024-06-19 22:00:00,Mumbai,Home & Kitchen,Debit Card,4,499,0.0,4.9,0,1996.0,June,6
+1295,2024-06-20 12:00:00,Delhi,Electronics,COD,5,999,5.0,4.1,0,4745.25,June,6
+1296,2024-06-21 02:00:00,Bangalore,Books,UPI,4,199,20.0,2.8,0,636.8000000000001,June,6
+1297,2024-06-21 16:00:00,Chennai,Sports,UPI,4,9999,10.0,3.9,0,35996.4,June,6
+1298,2024-06-22 06:00:00,Mumbai,Home & Kitchen,UPI,4,4999,20.0,4.5,0,15996.800000000001,June,6
+1299,2024-06-22 20:00:00,Hyderabad,Home & Kitchen,Debit Card,2,199,20.0,4.3,0,318.40000000000003,June,6
+1300,2024-06-23 10:00:00,Delhi,Sports,Debit Card,5,199,0.0,2.9,1,995.0,June,6
+1301,2024-06-24 00:00:00,Delhi,Home & Kitchen,UPI,4,499,10.0,4.9,0,1796.4,June,6
+1302,2024-06-24 14:00:00,Bangalore,Electronics,COD,5,4999,15.0,3.6,1,21245.75,June,6
+1303,2024-06-25 04:00:00,Bangalore,Home & Kitchen,UPI,3,4999,5.0,2.9,0,14247.15,June,6
+1304,2024-06-25 18:00:00,Hyderabad,Home & Kitchen,Credit Card,3,4999,20.0,3.0,0,11997.6,June,6
+1305,2024-06-26 08:00:00,Chennai,Clothing,Debit Card,4,499,10.0,2.7,0,1796.4,June,6
+1306,2024-06-26 22:00:00,Jaipur,Home & Kitchen,COD,5,199,0.0,4.5,0,995.0,June,6
+1307,2024-06-27 12:00:00,Bangalore,Sports,Debit Card,5,499,15.0,2.8,1,2120.75,June,6
+1308,2024-06-28 02:00:00,Mumbai,Sports,COD,5,2999,30.0,2.8,0,10496.5,June,6
+1309,2024-06-28 16:00:00,Kolkata,Clothing,UPI,2,2999,0.0,4.6,0,5998.0,June,6
+1310,2024-06-29 06:00:00,Mumbai,Electronics,COD,3,499,20.0,3.4,0,1197.6000000000001,June,6
+1311,2024-06-29 20:00:00,Bangalore,Sports,UPI,5,4999,5.0,2.6,1,23745.25,June,6
+1312,2024-06-30 10:00:00,Delhi,Books,COD,5,14999,20.0,2.6,0,59996.0,June,6
+1313,2024-07-01 00:00:00,Delhi,Electronics,Credit Card,2,199,20.0,2.9,0,318.40000000000003,July,7
+1314,2024-07-01 14:00:00,Jaipur,Sports,COD,2,499,5.0,3.0,0,948.0999999999999,July,7
+1315,2024-07-02 04:00:00,Kolkata,Books,Credit Card,5,499,5.0,4.2,0,2370.25,July,7
+1316,2024-07-02 18:00:00,Chennai,Clothing,Debit Card,1,499,20.0,2.9,0,399.20000000000005,July,7
+1317,2024-07-03 08:00:00,Bangalore,Home & Kitchen,Credit Card,5,14999,10.0,2.8,0,67495.5,July,7
+1318,2024-07-03 22:00:00,Delhi,Clothing,Debit Card,5,14999,20.0,4.4,0,59996.0,July,7
+1319,2024-07-04 12:00:00,Delhi,Electronics,UPI,2,999,0.0,4.2,0,1998.0,July,7
+1320,2024-07-05 02:00:00,Mumbai,Clothing,UPI,2,2999,25.0,3.6,0,4498.5,July,7
+1321,2024-07-05 16:00:00,Bangalore,Books,UPI,5,9999,20.0,3.9,1,39996.0,July,7
+1322,2024-07-06 06:00:00,Chennai,Electronics,UPI,5,4999,25.0,3.3,0,18746.25,July,7
+1323,2024-07-06 20:00:00,Hyderabad,Clothing,COD,5,1499,0.0,3.7,0,7495.0,July,7
+1324,2024-07-07 10:00:00,Mumbai,Clothing,UPI,2,14999,15.0,3.8,0,25498.3,July,7
+1325,2024-07-08 00:00:00,Jaipur,Clothing,Net Banking,5,9999,15.0,3.5,0,42495.75,July,7
+1326,2024-07-08 14:00:00,Chennai,Sports,UPI,5,14999,10.0,4.8,0,67495.5,July,7
+1327,2024-07-09 04:00:00,Hyderabad,Clothing,UPI,4,4999,10.0,2.5,0,17996.4,July,7
+1328,2024-07-09 18:00:00,Hyderabad,Clothing,Debit Card,1,1499,0.0,4.5,0,1499.0,July,7
+1329,2024-07-10 08:00:00,Bangalore,Home & Kitchen,Debit Card,3,999,20.0,2.8,1,2397.6,July,7
+1330,2024-07-10 22:00:00,Mumbai,Clothing,Credit Card,1,499,10.0,4.5,0,449.1,July,7
+1331,2024-07-11 12:00:00,Mumbai,Electronics,Credit Card,4,999,0.0,4.0,1,3996.0,July,7
+1332,2024-07-12 02:00:00,Chennai,Clothing,Debit Card,3,14999,15.0,4.6,1,38247.45,July,7
+1333,2024-07-12 16:00:00,Delhi,Electronics,UPI,5,999,10.0,2.7,0,4495.5,July,7
+1334,2024-07-13 06:00:00,Delhi,Electronics,Net Banking,4,9999,0.0,3.9,0,39996.0,July,7
+1335,2024-07-13 20:00:00,Delhi,Clothing,Net Banking,5,199,30.0,3.8,0,696.5,July,7
+1336,2024-07-14 10:00:00,Delhi,Clothing,Debit Card,2,14999,25.0,4.3,0,22498.5,July,7
+1337,2024-07-15 00:00:00,Kolkata,Sports,UPI,4,14999,10.0,,0,53996.4,July,7
+1338,2024-07-15 14:00:00,Chennai,Clothing,Debit Card,2,9999,0.0,,0,19998.0,July,7
+1339,2024-07-16 04:00:00,Bangalore,Home & Kitchen,UPI,4,2999,20.0,3.6,0,9596.800000000001,July,7
+1340,2024-07-16 18:00:00,Delhi,Home & Kitchen,UPI,4,1499,10.0,3.3,0,5396.400000000001,July,7
+1341,2024-07-17 08:00:00,Bangalore,Electronics,UPI,2,499,5.0,3.7,0,948.0999999999999,July,7
+1342,2024-07-17 22:00:00,Bangalore,Home & Kitchen,Credit Card,3,9999,10.0,2.8,0,26997.3,July,7
+1343,2024-07-18 12:00:00,Delhi,Electronics,COD,1,1499,10.0,4.9,1,1349.1000000000001,July,7
+1344,2024-07-19 02:00:00,Bangalore,Sports,Debit Card,5,4999,15.0,4.3,0,21245.75,July,7
+1345,2024-07-19 16:00:00,Mumbai,Electronics,Debit Card,4,1499,10.0,4.9,0,5396.400000000001,July,7
+1346,2024-07-20 06:00:00,Hyderabad,Clothing,Credit Card,5,4999,15.0,3.1,0,21245.75,July,7
+1347,2024-07-20 20:00:00,Hyderabad,Electronics,UPI,2,9999,25.0,4.7,0,14998.5,July,7
+1348,2024-07-21 10:00:00,Delhi,Sports,Credit Card,5,14999,10.0,4.5,0,67495.5,July,7
+1349,2024-07-22 00:00:00,Mumbai,Clothing,Net Banking,2,14999,20.0,4.2,1,23998.4,July,7
+1350,2024-07-22 14:00:00,Hyderabad,Home & Kitchen,UPI,5,2999,25.0,4.1,0,11246.25,July,7
+1351,2024-07-23 04:00:00,Bangalore,Electronics,COD,1,9999,10.0,3.3,0,8999.1,July,7
+1352,2024-07-23 18:00:00,Kolkata,Home & Kitchen,Credit Card,1,4999,10.0,4.5,0,4499.1,July,7
+1353,2024-07-24 08:00:00,Hyderabad,Electronics,Credit Card,1,1499,15.0,3.8,1,1274.1499999999999,July,7
+1354,2024-07-24 22:00:00,Delhi,Books,Debit Card,1,1499,15.0,2.7,0,1274.1499999999999,July,7
+1355,2024-07-25 12:00:00,Delhi,Electronics,Credit Card,1,4999,20.0,3.3,0,3999.2000000000003,July,7
+1356,2024-07-26 02:00:00,Hyderabad,Electronics,COD,1,999,10.0,4.8,0,899.1,July,7
+1357,2024-07-26 16:00:00,Delhi,Electronics,COD,2,2999,30.0,4.6,0,4198.599999999999,July,7
+1358,2024-07-27 06:00:00,Hyderabad,Clothing,Credit Card,4,199,0.0,5.0,0,796.0,July,7
+1359,2024-07-27 20:00:00,Pune,Home & Kitchen,UPI,5,14999,0.0,,0,74995.0,July,7
+1360,2024-07-28 10:00:00,Hyderabad,Electronics,Credit Card,1,499,15.0,3.1,1,424.15,July,7
+1361,2024-07-29 00:00:00,Mumbai,Books,COD,2,1499,5.0,2.9,0,2848.1,July,7
+1362,2024-07-29 14:00:00,Hyderabad,Clothing,UPI,2,499,5.0,3.0,0,948.0999999999999,July,7
+1363,2024-07-30 04:00:00,Bangalore,Clothing,Debit Card,2,199,5.0,2.5,0,378.09999999999997,July,7
+1364,2024-07-30 18:00:00,Bangalore,Clothing,Debit Card,4,9999,,3.5,0,39996.0,July,7
+1365,2024-07-31 08:00:00,Pune,Clothing,Debit Card,5,499,0.0,3.0,0,2495.0,July,7
+1366,2024-07-31 22:00:00,Mumbai,Home & Kitchen,UPI,4,199,30.0,3.5,0,557.1999999999999,July,7
+1367,2024-08-01 12:00:00,Jaipur,Electronics,Debit Card,3,14999,5.0,4.8,1,42747.15,August,8
+1368,2024-08-02 02:00:00,Pune,Electronics,COD,2,4999,20.0,3.6,0,7998.400000000001,August,8
+1369,2024-08-02 16:00:00,Delhi,Books,UPI,3,999,20.0,4.7,0,2397.6,August,8
+1370,2024-08-03 06:00:00,Delhi,Sports,UPI,1,14999,25.0,4.0,0,11249.25,August,8
+1371,2024-08-03 20:00:00,Delhi,Clothing,Net Banking,1,1499,0.0,3.1,0,1499.0,August,8
+1372,2024-08-04 10:00:00,Delhi,Electronics,UPI,4,199,25.0,3.4,0,597.0,August,8
+1373,2024-08-05 00:00:00,Delhi,Home & Kitchen,COD,5,499,10.0,2.7,0,2245.5,August,8
+1374,2024-08-05 14:00:00,Chennai,Clothing,Credit Card,3,1499,15.0,3.3,0,3822.45,August,8
+1375,2024-08-06 04:00:00,Delhi,Electronics,UPI,5,999,15.0,4.2,1,4245.75,August,8
+1376,2024-08-06 18:00:00,Mumbai,Electronics,COD,4,4999,20.0,2.7,0,15996.800000000001,August,8
+1377,2024-08-07 08:00:00,Kolkata,Home & Kitchen,Credit Card,1,9999,5.0,3.0,0,9499.05,August,8
+1378,2024-08-07 22:00:00,Delhi,Home & Kitchen,Credit Card,5,1499,20.0,3.5,0,5996.0,August,8
+1379,2024-08-08 12:00:00,Kolkata,Electronics,Credit Card,5,9999,10.0,5.0,1,44995.5,August,8
+1380,2024-08-09 02:00:00,Mumbai,Electronics,Credit Card,1,199,20.0,4.5,0,159.20000000000002,August,8
+1381,2024-08-09 16:00:00,Delhi,Electronics,UPI,3,999,30.0,4.3,0,2097.9,August,8
+1382,2024-08-10 06:00:00,Chennai,Home & Kitchen,Credit Card,1,499,5.0,2.8,0,474.04999999999995,August,8
+1383,2024-08-10 20:00:00,Hyderabad,Electronics,Net Banking,5,999,30.0,4.5,0,3496.5,August,8
+1384,2024-08-11 10:00:00,Kolkata,Electronics,UPI,3,999,,4.5,0,2997.0,August,8
+1385,2024-08-12 00:00:00,Chennai,Books,Debit Card,3,2999,0.0,4.0,0,8997.0,August,8
+1386,2024-08-12 14:00:00,Kolkata,Electronics,UPI,1,999,0.0,5.0,0,999.0,August,8
+1387,2024-08-13 04:00:00,Mumbai,Home & Kitchen,Debit Card,5,999,5.0,3.3,0,4745.25,August,8
+1388,2024-08-13 18:00:00,Delhi,Electronics,UPI,4,14999,15.0,4.9,0,50996.6,August,8
+1389,2024-08-14 08:00:00,Chennai,Electronics,Net Banking,5,1499,0.0,4.8,0,7495.0,August,8
+1390,2024-08-14 22:00:00,Kolkata,Electronics,Credit Card,2,499,0.0,2.5,0,998.0,August,8
+1391,2024-08-15 12:00:00,Jaipur,Home & Kitchen,UPI,4,14999,25.0,3.6,0,44997.0,August,8
+1392,2024-08-16 02:00:00,Bangalore,Books,UPI,3,14999,20.0,4.9,1,35997.6,August,8
+1393,2024-08-16 16:00:00,Mumbai,Books,UPI,4,1499,20.0,2.8,0,4796.8,August,8
+1394,2024-08-17 06:00:00,Chennai,Clothing,Credit Card,3,1499,25.0,3.9,1,3372.75,August,8
+1395,2024-08-17 20:00:00,Mumbai,Home & Kitchen,UPI,3,199,20.0,4.9,0,477.6,August,8
+1396,2024-08-18 10:00:00,Pune,Electronics,COD,4,1499,0.0,3.9,0,5996.0,August,8
+1397,2024-08-19 00:00:00,Kolkata,Electronics,Credit Card,3,2999,10.0,3.0,1,8097.3,August,8
+1398,2024-08-19 14:00:00,Bangalore,Books,UPI,3,2999,20.0,4.0,0,7197.6,August,8
+1399,2024-08-20 04:00:00,Chennai,Electronics,Debit Card,2,14999,5.0,3.0,0,28498.1,August,8
+1400,2024-08-20 18:00:00,Chennai,Electronics,Debit Card,5,9999,15.0,3.8,0,42495.75,August,8
+1401,2024-08-21 08:00:00,Delhi,Electronics,UPI,5,199,0.0,2.7,0,995.0,August,8
+1402,2024-08-21 22:00:00,Pune,Electronics,UPI,2,9999,5.0,4.0,0,18998.1,August,8
+1403,2024-08-22 12:00:00,Bangalore,Electronics,UPI,4,9999,10.0,3.8,0,35996.4,August,8
+1404,2024-08-23 02:00:00,Kolkata,Home & Kitchen,Debit Card,1,14999,15.0,4.4,0,12749.15,August,8
+1405,2024-08-23 16:00:00,Mumbai,Clothing,Debit Card,1,4999,15.0,4.1,0,4249.15,August,8
+1406,2024-08-24 06:00:00,Pune,Books,Credit Card,1,14999,15.0,3.9,0,12749.15,August,8
+1407,2024-08-24 20:00:00,Mumbai,Books,COD,2,499,0.0,4.2,0,998.0,August,8
+1408,2024-08-25 10:00:00,Delhi,Clothing,COD,2,499,0.0,2.9,0,998.0,August,8
+1409,2024-08-26 00:00:00,Pune,Electronics,Credit Card,3,1499,25.0,4.0,0,3372.75,August,8
+1410,2024-08-26 14:00:00,Delhi,Clothing,COD,1,1499,15.0,2.9,0,1274.1499999999999,August,8
+1411,2024-08-27 04:00:00,Mumbai,Home & Kitchen,UPI,4,4999,0.0,4.8,0,19996.0,August,8
+1412,2024-08-27 18:00:00,Jaipur,Electronics,UPI,4,1499,20.0,2.7,1,4796.8,August,8
+1413,2024-08-28 08:00:00,Jaipur,Home & Kitchen,UPI,1,499,5.0,3.6,0,474.04999999999995,August,8
+1414,2024-08-28 22:00:00,Hyderabad,Clothing,UPI,1,9999,10.0,4.2,0,8999.1,August,8
+1415,2024-08-29 12:00:00,Hyderabad,Home & Kitchen,Credit Card,1,14999,0.0,3.6,0,14999.0,August,8
+1416,2024-08-30 02:00:00,Bangalore,Clothing,COD,2,999,20.0,2.7,0,1598.4,August,8
+1417,2024-08-30 16:00:00,Mumbai,Electronics,UPI,2,2999,15.0,3.9,0,5098.3,August,8
+1418,2024-08-31 06:00:00,Mumbai,Sports,UPI,2,999,5.0,4.1,0,1898.1,August,8
+1419,2024-08-31 20:00:00,Chennai,Books,Credit Card,5,999,25.0,4.3,0,3746.25,August,8
+1420,2024-09-01 10:00:00,Chennai,Electronics,COD,4,499,10.0,3.4,1,1796.4,September,9
+1421,2024-09-02 00:00:00,Kolkata,Books,UPI,4,999,5.0,3.9,0,3796.2,September,9
+1422,2024-09-02 14:00:00,Chennai,Clothing,Credit Card,3,14999,0.0,3.6,0,44997.0,September,9
+1423,2024-09-03 04:00:00,Delhi,Books,UPI,2,4999,5.0,4.2,0,9498.1,September,9
+1424,2024-09-03 18:00:00,Bangalore,Books,UPI,5,199,0.0,,0,995.0,September,9
+1425,2024-09-04 08:00:00,Delhi,Clothing,Net Banking,5,1499,15.0,3.8,0,6370.75,September,9
+1426,2024-09-04 22:00:00,Bangalore,Electronics,Net Banking,4,199,20.0,3.1,0,636.8000000000001,September,9
+1427,2024-09-05 12:00:00,Bangalore,Electronics,UPI,2,9999,10.0,2.5,1,17998.2,September,9
+1428,2024-09-06 02:00:00,Kolkata,Clothing,Net Banking,3,14999,5.0,2.9,0,42747.15,September,9
+1429,2024-09-06 16:00:00,Mumbai,Home & Kitchen,Debit Card,2,14999,0.0,2.8,0,29998.0,September,9
+1430,2024-09-07 06:00:00,Delhi,Electronics,COD,1,2999,5.0,3.6,0,2849.0499999999997,September,9
+1431,2024-09-07 20:00:00,Delhi,Electronics,Credit Card,2,14999,10.0,4.0,0,26998.2,September,9
+1432,2024-09-08 10:00:00,Chennai,Books,Credit Card,1,1499,20.0,3.0,0,1199.2,September,9
+1433,2024-09-09 00:00:00,Hyderabad,Sports,Credit Card,1,14999,0.0,4.8,0,14999.0,September,9
+1434,2024-09-09 14:00:00,Delhi,Clothing,Debit Card,3,999,20.0,2.5,0,2397.6,September,9
+1435,2024-09-10 04:00:00,Delhi,Electronics,UPI,4,2999,25.0,4.4,0,8997.0,September,9
+1436,2024-09-10 18:00:00,Chennai,Electronics,UPI,2,1499,10.0,4.1,0,2698.2000000000003,September,9
+1437,2024-09-11 08:00:00,Delhi,Electronics,UPI,1,4999,20.0,3.4,0,3999.2000000000003,September,9
+1438,2024-09-11 22:00:00,Kolkata,Sports,Debit Card,2,4999,15.0,2.6,0,8498.3,September,9
+1439,2024-09-12 12:00:00,Chennai,Electronics,UPI,4,4999,15.0,4.1,0,16996.6,September,9
+1440,2024-09-13 02:00:00,Delhi,Home & Kitchen,Debit Card,4,4999,10.0,3.5,0,17996.4,September,9
+1441,2024-09-13 16:00:00,Delhi,Electronics,Net Banking,5,999,10.0,4.8,1,4495.5,September,9
+1442,2024-09-14 06:00:00,Jaipur,Home & Kitchen,UPI,4,14999,5.0,3.9,1,56996.2,September,9
+1443,2024-09-14 20:00:00,Mumbai,Home & Kitchen,Debit Card,3,199,5.0,4.8,0,567.15,September,9
+1444,2024-09-15 10:00:00,Mumbai,Books,Credit Card,1,1499,5.0,3.1,0,1424.05,September,9
+1445,2024-09-16 00:00:00,Kolkata,Electronics,COD,5,999,15.0,4.3,0,4245.75,September,9
+1446,2024-09-16 14:00:00,Pune,Electronics,UPI,3,4999,0.0,4.0,0,14997.0,September,9
+1447,2024-09-17 04:00:00,Jaipur,Electronics,Debit Card,2,9999,25.0,4.3,0,14998.5,September,9
+1448,2024-09-17 18:00:00,Chennai,Sports,COD,1,14999,20.0,3.0,0,11999.2,September,9
+1449,2024-09-18 08:00:00,Mumbai,Books,COD,4,199,10.0,4.2,1,716.4,September,9
+1450,2024-09-18 22:00:00,Delhi,Home & Kitchen,Debit Card,1,9999,0.0,3.7,1,9999.0,September,9
+1451,2024-09-19 12:00:00,Chennai,Home & Kitchen,Credit Card,2,2999,25.0,4.4,0,4498.5,September,9
+1452,2024-09-20 02:00:00,Hyderabad,Home & Kitchen,Debit Card,5,9999,20.0,3.3,0,39996.0,September,9
+1453,2024-09-20 16:00:00,Bangalore,Electronics,COD,5,2999,20.0,4.7,0,11996.0,September,9
+1454,2024-09-21 06:00:00,Pune,Sports,Credit Card,5,2999,5.0,2.7,0,14245.25,September,9
+1455,2024-09-21 20:00:00,Delhi,Clothing,UPI,4,4999,10.0,4.5,0,17996.4,September,9
+1456,2024-09-22 10:00:00,Bangalore,Clothing,COD,3,2999,0.0,4.7,0,8997.0,September,9
+1457,2024-09-23 00:00:00,Delhi,Clothing,Debit Card,3,499,0.0,4.5,0,1497.0,September,9
+1458,2024-09-23 14:00:00,Bangalore,Electronics,Debit Card,1,1499,20.0,3.8,0,1199.2,September,9
+1459,2024-09-24 04:00:00,Delhi,Electronics,UPI,4,1499,20.0,3.6,1,4796.8,September,9
+1460,2024-09-24 18:00:00,Delhi,Home & Kitchen,Debit Card,5,4999,15.0,5.0,0,21245.75,September,9
+1461,2024-09-25 08:00:00,Delhi,Electronics,Credit Card,5,499,25.0,3.1,0,1871.25,September,9
+1462,2024-09-25 22:00:00,Hyderabad,Home & Kitchen,Debit Card,2,9999,15.0,3.9,0,16998.3,September,9
+1463,2024-09-26 12:00:00,Chennai,Electronics,UPI,2,999,10.0,4.2,0,1798.2,September,9
+1464,2024-09-27 02:00:00,Hyderabad,Clothing,Debit Card,5,9999,5.0,4.3,0,47495.25,September,9
+1465,2024-09-27 16:00:00,Jaipur,Electronics,Net Banking,5,14999,25.0,3.0,0,56246.25,September,9
+1466,2024-09-28 06:00:00,Mumbai,Clothing,UPI,4,999,0.0,4.1,1,3996.0,September,9
+1467,2024-09-28 20:00:00,Mumbai,Home & Kitchen,Net Banking,3,2999,25.0,,1,6747.75,September,9
+1468,2024-09-29 10:00:00,Kolkata,Electronics,Credit Card,2,199,20.0,2.6,0,318.40000000000003,September,9
+1469,2024-09-30 00:00:00,Mumbai,Home & Kitchen,COD,3,999,0.0,,0,2997.0,September,9
+1470,2024-09-30 14:00:00,Jaipur,Clothing,Debit Card,4,199,15.0,2.6,0,676.6,September,9
+1471,2024-10-01 04:00:00,Delhi,Home & Kitchen,Credit Card,5,1499,,3.4,0,7495.0,October,10
+1472,2024-10-01 18:00:00,Jaipur,Sports,Debit Card,3,199,15.0,2.5,1,507.45,October,10
+1473,2024-10-02 08:00:00,Delhi,Home & Kitchen,COD,5,1499,25.0,2.7,0,5621.25,October,10
+1474,2024-10-02 22:00:00,Pune,Electronics,Credit Card,5,499,25.0,4.8,0,1871.25,October,10
+1475,2024-10-03 12:00:00,Bangalore,Electronics,UPI,1,499,10.0,3.4,0,449.1,October,10
+1476,2024-10-04 02:00:00,Jaipur,Electronics,Debit Card,3,4999,10.0,3.6,0,13497.300000000001,October,10
+1477,2024-10-04 16:00:00,Delhi,Home & Kitchen,COD,3,4999,25.0,3.0,0,11247.75,October,10
+1478,2024-10-05 06:00:00,Hyderabad,Electronics,Debit Card,5,2999,15.0,4.0,0,12745.75,October,10
+1479,2024-10-05 20:00:00,Jaipur,Clothing,Debit Card,4,999,,4.0,0,3996.0,October,10
+1480,2024-10-06 10:00:00,Bangalore,Home & Kitchen,Credit Card,1,2999,0.0,3.4,0,2999.0,October,10
+1481,2024-10-07 00:00:00,Hyderabad,Clothing,COD,5,1499,15.0,3.3,0,6370.75,October,10
+1482,2024-10-07 14:00:00,Chennai,Books,UPI,2,2999,25.0,4.7,0,4498.5,October,10
+1483,2024-10-08 04:00:00,Bangalore,Electronics,Credit Card,2,199,20.0,3.5,0,318.40000000000003,October,10
+1484,2024-10-08 18:00:00,Hyderabad,Electronics,UPI,1,1499,15.0,3.7,0,1274.1499999999999,October,10
+1485,2024-10-09 08:00:00,Hyderabad,Home & Kitchen,UPI,4,4999,0.0,3.2,0,19996.0,October,10
+1486,2024-10-09 22:00:00,Pune,Clothing,Credit Card,5,499,5.0,4.5,0,2370.25,October,10
+1487,2024-10-10 12:00:00,Delhi,Home & Kitchen,Credit Card,3,4999,25.0,3.5,0,11247.75,October,10
+1488,2024-10-11 02:00:00,Mumbai,Clothing,Debit Card,1,999,0.0,3.8,0,999.0,October,10
+1489,2024-10-11 16:00:00,Jaipur,Electronics,Credit Card,4,1499,5.0,3.1,1,5696.2,October,10
+1490,2024-10-12 06:00:00,Pune,Books,Credit Card,3,1499,0.0,5.0,1,4497.0,October,10
+1491,2024-10-12 20:00:00,Bangalore,Books,UPI,2,199,15.0,3.2,0,338.3,October,10
+1492,2024-10-13 10:00:00,Hyderabad,Home & Kitchen,Credit Card,2,999,25.0,4.4,1,1498.5,October,10
+1493,2024-10-14 00:00:00,Mumbai,Electronics,UPI,3,499,5.0,3.6,0,1422.1499999999999,October,10
+1494,2024-10-14 14:00:00,Delhi,Home & Kitchen,UPI,1,9999,10.0,3.0,0,8999.1,October,10
+1495,2024-10-15 04:00:00,Bangalore,Clothing,Debit Card,2,1499,15.0,4.5,0,2548.2999999999997,October,10
+1496,2024-10-15 18:00:00,Mumbai,Electronics,Debit Card,5,1499,30.0,3.3,0,5246.5,October,10
+1497,2024-10-16 08:00:00,Hyderabad,Sports,Debit Card,3,199,0.0,4.7,0,597.0,October,10
+1498,2024-10-16 22:00:00,Delhi,Electronics,Credit Card,3,2999,10.0,,0,8097.3,October,10
+1499,2024-10-17 12:00:00,Jaipur,Sports,Credit Card,2,14999,10.0,4.6,0,26998.2,October,10
+1500,2024-10-18 02:00:00,Jaipur,Clothing,COD,1,499,25.0,2.6,0,374.25,October,10
